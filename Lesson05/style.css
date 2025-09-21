@@ -1,0 +1,55 @@
+
+.escheblock{
+        display:flex;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+    
+.text{
+    background-size: 250px;
+
+}
+.block1{
+background-image: url(https://headlinerecords.com/cdn/shop/files/EMBP274.jpg?v=1738285745);
+background-color: brown;
+}
+.block2{
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZOnoS1dzhvlJ3UFPhbkiGtfIMwS69oPfi5w&s);
+background-color: brown;
+}
+.block3{
+background-image: url(https://upload.wikimedia.org/wikipedia/commons/9/94/Lynyrd_Skynyrd_Logo.svg);
+background-color: brown;
+}
+.block4{
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnvv8VMHFUU3TpFtidBitCP9vhYXxeqX8iSw&s);
+background-color: brown;
+}
+.block5{
+background-image: url(https://www.smbguitars.com/wp-content/uploads/2020/11/SMB-Nevada-Oct-15-12-1.png);
+background-color: brown;
+}
+.block6{
+    background-image: url(https://danvillemusic.com/cdn/shop/files/85FB97EB-734C-4FC2-A9B8-9E0F7249984A.jpg?v=1731455788);
+    background-color: brown;
+}
+.block7{
+    background-image: url(https://sanny.by/assets/images/Shop/School/cr005_2_s.jpg);
+    background-color: brown;
+}
+.block8{
+    background-image: url(https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2009010/capsule_616x353.jpg?t=1727009933);
+    background-color: brown;
+}
+.badge{
+    background-color: yellow;
+    width: max-content;
+
+}
+.main-text{
+    font-size: 30px;
+}
+.badgeHelper{
+    background-color:aliceblue;
+    font-size: 30px;
+}
